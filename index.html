@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <style>
+        button{
+            padding: 10px;
+            color: blueviolet;
+        }
+    </style>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img style="max-width: 200px;" id="1" src="">
+    <img style="max-width: 200px;" id="2" src="">
+    <img style="max-width: 200px;" id="3" src="">
+    <br><br>
+    <button onclick="pegarcartinhas()">rotarota</button>
+
+    <script>
+
+        function getRandomInt(min, max) {
+  min = Math.ceil(min);
+  max = Math.floor(max);
+  return Math.floor(Math.random() * (max - min) + min); // The maximum is exclusive and the minimum is inclusive
+}
+
+        carta1 = document.getElementById("1");
+        carta2 = document.getElementById("2");
+        carta3 = document.getElementById("3");
+
+        
+
+        function pegarcartinhas(){
+            c1 = getRandomInt(1, 10);
+        carta1.src = "carta_" + c1 + ".jpg";
+            c2 = getRandomInt(11, 25);
+        carta2.src = "carta_" + c2 + ".jpg";
+            c3 = getRandomInt(11, 25)
+            if(c3==c2){c3 = getRandomInt(11, 25)};
+            if(c3==c2){c3 = getRandomInt(11, 25)};
+            if(c3==c2){c3 = getRandomInt(11, 25)};
+        carta3.src = "carta_" + c3 + ".jpg";
+
+    } 
+    </script>
+</body>
+</html>
